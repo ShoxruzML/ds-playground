@@ -1,1 +1,3 @@
 ds-playground: made to simulate real-time git conflicts 
+how to run: python stats.py on Windows, python3 stats.py on Linux and Mac and so on 
+.....
