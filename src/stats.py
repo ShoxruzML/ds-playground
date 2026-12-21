@@ -5,3 +5,6 @@ def mean(elements:list):
     else: return 0
 
 print(mean([1, 2, 3, 4, 5]))
+
+""" funksiya o'rtacha qiymat qaytaradi
+"""
